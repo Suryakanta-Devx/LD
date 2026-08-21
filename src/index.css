@@ -1,0 +1,118 @@
+:root {
+  --font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  /* Sidebar theme */
+  --sidebar-bg: #091224;
+  --sidebar-bg-secondary: #0f1c38;
+  --sidebar-text: #94a3b8;
+  --sidebar-text-active: #ffffff;
+  --sidebar-section-title: #64748b;
+  --sidebar-border: #1e293b;
+  --sidebar-active-pill: #2563eb;
+  --sidebar-active-shadow: 0 4px 14px rgba(37, 99, 235, 0.4);
+
+  /* Content area */
+  --main-bg: #f8fafc;
+  --card-bg: #ffffff;
+  --card-border: #e2e8f0;
+  --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.03);
+  --card-hover-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+
+  /* Typography */
+  --text-primary: #0f172a;
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+  --text-dark: #1e293b;
+
+  /* Theme Accents */
+  --purple-primary: #8b5cf6;
+  --purple-bg: #f5f3ff;
+  --purple-border: #e9d5ff;
+
+  --green-primary: #10b981;
+  --green-bg: #ecfdf5;
+  --green-border: #a7f3d0;
+  --green-badge: #dcfce7;
+  --green-text: #15803d;
+
+  --blue-primary: #3b82f6;
+  --blue-bg: #eff6ff;
+  --blue-border: #bfdbfe;
+  --blue-badge: #dbeafe;
+  --blue-text: #1d4ed8;
+
+  --orange-primary: #f59e0b;
+  --orange-accent: #ea580c;
+  --orange-bg: #fffbeb;
+  --orange-border: #fde68a;
+  --amber-badge: #fef3c7;
+  --amber-text: #b45309;
+
+  --red-primary: #ef4444;
+  --red-bg: #fef2f2;
+  --red-border: #fecaca;
+  --red-badge: #fee2e2;
+  --red-text: #b91c1c;
+
+  /* Transitions */
+  --transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--main-bg);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  outline: none;
+}
+
+input {
+  font-family: inherit;
+  outline: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Custom modern scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
